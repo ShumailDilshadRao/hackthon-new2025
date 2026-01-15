@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.11, JavaScript/TypeScript for Docusaurus, ROS 2 Humble Hawksbill + Docusaurus, FastAPI, Qdrant Cloud, OpenAI API, ROS 2 libraries, Gazebo, NVIDIA Isaac Sim (001-physical-ai-humanoid-textbook)
+- Qdrant Cloud for vector storage, Git-based version control for content, GitHub Pages hosting (001-physical-ai-humanoid-textbook)
+
+## Recent Changes
+- 001-physical-ai-humanoid-textbook: Added Python 3.11, JavaScript/TypeScript for Docusaurus, ROS 2 Humble Hawksbill + Docusaurus, FastAPI, Qdrant Cloud, OpenAI API, ROS 2 libraries, Gazebo, NVIDIA Isaac Sim
